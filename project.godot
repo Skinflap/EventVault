@@ -1,0 +1,17 @@
+; Engine configuration file.
+; EventVault — drop-in decoupled event bus for Godot 4.
+
+config_version=5
+
+[application]
+
+config/name="EventVault"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+EventVault="*res://addons/event_vault/event_vault.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/event_vault/plugin.cfg")
